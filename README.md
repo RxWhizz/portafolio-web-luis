@@ -63,6 +63,7 @@ zona: 'Hermosillo, Sonora'          // opcional
 - México: `52` + 10 dígitos. Guatemala `502`, El Salvador `503`, Honduras `504`, Nicaragua `505`, Costa Rica `506`, Panamá `507`.
 - Mientras `whatsapp` y `correo` estén vacíos (o mal escritos), la portada **no muestra botones de contacto**; sólo el aviso “Datos de contacto disponibles muy pronto”.
 - Si llenas sólo uno de los dos, sólo aparece ese botón.
+- Al cambiar tu contacto en el sitio publicado, sube también el número de versión en `index.html` (`config/contacto.js?v=2` → `?v=3`) para que los navegadores no muestren el dato anterior guardado en caché.
 
 ## Adaptar una demo a otro negocio
 
