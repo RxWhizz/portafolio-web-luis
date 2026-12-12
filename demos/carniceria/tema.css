@@ -1,0 +1,20 @@
+/* Identidad visual · Carnes El Mezquite */
+.demo--carniceria h1 { font-weight: 700; font-style: italic; }
+.demo--carniceria h2 { font-weight: 700; }
+.demo--carniceria .encabezado { background: #fffaf3; }
+.demo--carniceria .marca__logo { border-radius: 50%; font-family: Georgia, serif; font-style: italic; }
+.demo--carniceria .hero .boton--primario { background: #e0a33a; color: #2a1a14; }
+.demo--carniceria .hero .boton--secundario { color: #fff; }
+.demo--carniceria .seccion__cabeza { margin-left: auto; margin-right: auto; text-align: center; }
+.demo--carniceria .seccion__cabeza h2::after {
+  content: ""; display: block; width: 64px; height: 3px; margin: 12px auto 0; background: #e0a33a; border-radius: 3px;
+}
+.demo--carniceria .tarjeta { border: 0; box-shadow: 0 10px 30px rgba(122, 30, 30, .12); }
+.demo--carniceria .tarjeta__imagen { padding: 10px 10px 0; background: transparent; }
+.demo--carniceria .tarjeta__imagen img { border-radius: 12px; }
+.demo--carniceria .tarjetas--horizontal .tarjeta__imagen { padding: 10px; }
+.demo--carniceria .etiquetas li { background: #fff3e0; border-color: #ecd3ac; }
+.demo--carniceria .aviso { text-align: center; padding: 28px 20px; background: #7a1e1e url("img/textura.svg") center / 220px; }
+.demo--carniceria .datos-rapidos { background: #7a1e1e; color: #fff8ef; border: 0; }
+.demo--carniceria .formulario { border: 0; }
+.demo--carniceria .horario tr.hoy { background: #fbe8c8; }

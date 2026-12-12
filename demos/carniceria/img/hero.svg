@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Corte de res sobre tabla">
+<defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b47a45"/><stop offset="1" stop-color="#7d4c24"/></linearGradient>
+<radialGradient id="r" cx=".45" cy=".4" r=".7"><stop offset="0" stop-color="#cf4a40"/><stop offset="1" stop-color="#7f1f1a"/></radialGradient>
+<linearGradient id="k" x1="0" x2="1"><stop offset="0" stop-color="#b8bec5"/><stop offset=".5" stop-color="#f3f5f7"/><stop offset="1" stop-color="#a1a8b0"/></linearGradient></defs>
+<rect width="640" height="480" fill="#2a1a14"/>
+<circle cx="520" cy="80" r="160" fill="#3a241b"/>
+<rect x="60" y="90" width="520" height="330" rx="40" fill="url(#w)"/>
+<path d="M80 150h480M80 210h480M80 280h480M80 350h480" stroke="#5e3718" stroke-width="3" opacity=".35"/>
+<circle cx="540" cy="255" r="16" fill="#5e3718" opacity=".6"/>
+<path d="M150 210c40-70 200-90 300-50s80 120 20 160-220 40-290 0-60-60-30-110z" fill="url(#r)" stroke="#f4dfd0" stroke-width="12"/>
+<path d="M300 170c-10 60 0 120 30 160" stroke="#f6eee2" stroke-width="16" stroke-linecap="round" fill="none"/>
+<path d="M190 240c40 10 80 0 100-20M200 290c40 0 70-20 90-40M350 210c30 10 60 30 70 60" stroke="#f4dfd0" stroke-width="4" fill="none" opacity=".6"/>
+<g fill="#fff"><circle cx="230" cy="200" r="3"/><circle cx="380" cy="300" r="3"/><circle cx="420" cy="230" r="2.5"/><circle cx="260" cy="320" r="2.5"/></g>
+<g stroke="#4f7a3a" stroke-width="4" fill="#6a9a4c"><path d="M470 380c30-60 60-100 100-130" fill="none"/><ellipse cx="495" cy="340" rx="14" ry="5" transform="rotate(-55 495 340)"/><ellipse cx="515" cy="312" rx="14" ry="5" transform="rotate(-50 515 312)"/><ellipse cx="537" cy="287" rx="14" ry="5" transform="rotate(-45 537 287)"/><ellipse cx="480" cy="320" rx="14" ry="5" transform="rotate(35 480 320)"/><ellipse cx="502" cy="294" rx="14" ry="5" transform="rotate(35 502 294)"/></g>
+<g transform="rotate(-20 160 140)"><rect x="70" y="128" width="70" height="22" rx="8" fill="#2a1a14"/><path d="M140 126h150c10 0 20 6 20 14l-20 12H140z" fill="url(#k)" stroke="#7d858e" stroke-width="2"/></g>
+<g fill="#fff" opacity=".9"><circle cx="440" cy="390" r="2"/><circle cx="452" cy="396" r="2"/><circle cx="430" cy="400" r="2"/><circle cx="446" cy="404" r="2"/></g>
+</svg>

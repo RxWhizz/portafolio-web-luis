@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Mantenimiento de minisplit">
+<rect width="400" height="300" fill="#f2f9fd"/>
+<g transform="translate(30 40)"><g><rect x="0" y="0" width="240" height="78" rx="16" fill="#ffffff" stroke="#c4d3df" stroke-width="3"/><rect x="14" y="56" width="212" height="10" rx="5" fill="#e3ecf3"/><circle cx="210" cy="24" r="4" fill="#18b6c9"/><rect x="24" y="18" width="60" height="8" rx="4" fill="#e3ecf3"/></g></g>
+<g transform="translate(60 150) rotate(-6)"><rect width="180" height="100" rx="10" fill="#ffffff" stroke="#9fb6c8" stroke-width="4"/><g stroke="#c9d8e4" stroke-width="3"><path d="M10 20h160M10 35h160M10 50h160M10 65h160M10 80h160"/><path d="M30 8v84M60 8v84M90 8v84M120 8v84M150 8v84"/></g></g>
+<g transform="translate(290 120)"><rect x="0" y="40" width="56" height="110" rx="14" fill="#18b6c9"/><rect x="10" y="20" width="36" height="26" rx="4" fill="#0b6fb8"/><path d="M14 20l-20-14h46v14z" fill="#0b6fb8"/><path d="M46 30h20l-8 12" fill="none" stroke="#0b6fb8" stroke-width="6" stroke-linejoin="round"/><rect x="8" y="70" width="40" height="40" rx="6" fill="#ffffff" opacity=".7"/></g>
+<g fill="#18b6c9" opacity=".6"><circle cx="270" cy="128" r="4"/><circle cx="256" cy="118" r="3"/><circle cx="262" cy="140" r="3"/><circle cx="246" cy="132" r="2.5"/></g>
+</svg>

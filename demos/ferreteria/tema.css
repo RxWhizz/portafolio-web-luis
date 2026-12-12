@@ -1,0 +1,24 @@
+/* Identidad visual · Ferretería La Escuadra */
+.demo--ferreteria h1, .demo--ferreteria h2 { text-transform: uppercase; letter-spacing: -.01em; }
+.demo--ferreteria .encabezado { background: #1d1d1b; color: #fff; border-bottom: 0; }
+.demo--ferreteria .encabezado::after {
+  content: ""; display: block; height: 8px;
+  background: repeating-linear-gradient(-45deg, #f2b705 0 14px, #1d1d1b 14px 28px);
+}
+.demo--ferreteria .marca__giro { color: #cfcabc; }
+.demo--ferreteria .menu a:hover { color: #f2b705; }
+.demo--ferreteria .hero__imagen { position: relative; }
+.demo--ferreteria .hero__imagen::before {
+  content: ""; position: absolute; inset: 14px -10px -10px 14px; background: #f2b705; border-radius: 6px; z-index: -1;
+}
+.demo--ferreteria .hero__imagen img { box-shadow: none; border: 3px solid #1d1d1b; }
+.demo--ferreteria .hero { isolation: isolate; }
+.demo--ferreteria .hero__antetitulo { color: #b35000; }
+.demo--ferreteria .boton--primario { border-color: #1d1d1b; box-shadow: 3px 3px 0 #1d1d1b; }
+.demo--ferreteria .tarjeta { border: 2px solid #1d1d1b; box-shadow: 4px 4px 0 #1d1d1b; }
+.demo--ferreteria .tarjeta__imagen { border-bottom: 2px solid #1d1d1b; }
+.demo--ferreteria .aviso { background: #1d1d1b; color: #fff; border-left: 10px solid #f2b705; }
+.demo--ferreteria .aviso h2 { color: #f2b705; }
+.demo--ferreteria .datos-rapidos { background: #fff8db; }
+.demo--ferreteria .pasos li::before { border-radius: 4px; background: #1d1d1b; color: #f2b705; }
+.demo--ferreteria .formulario { border: 2px solid #1d1d1b; box-shadow: 6px 6px 0 #f2b705; }

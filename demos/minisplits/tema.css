@@ -1,0 +1,15 @@
+/* Identidad visual · FríoClaro Minisplits */
+.demo--minisplits h1, .demo--minisplits h2 { font-weight: 700; letter-spacing: -.02em; }
+.demo--minisplits .hero { background: linear-gradient(180deg, #e3f2fc 0%, #ffffff 100%); }
+.demo--minisplits .hero__antetitulo { color: #0a8fa1; }
+.demo--minisplits .hero--tarjeta .hero__texto { border: 1px solid #d3e3f0; }
+.demo--minisplits .marca__logo { border-radius: 50%; background: linear-gradient(135deg, #0b6fb8, #18b6c9); }
+.demo--minisplits .boton { border-radius: 999px; }
+.demo--minisplits .boton--primario { background: linear-gradient(135deg, #0b6fb8, #0f86c9); }
+.demo--minisplits .datos-rapidos { background: #0b6fb8; color: #fff; border: 0; }
+.demo--minisplits .tarjeta { border: 0; box-shadow: 0 8px 28px rgba(11, 111, 184, .12); }
+.demo--minisplits .tarjeta__nota { color: #4a6075; font-weight: 600; }
+.demo--minisplits .chips li { background: #e3f2fc; border-color: #bcdcf3; color: #0b4f86; }
+.demo--minisplits .aviso { background: linear-gradient(135deg, #0a8fa1, #0b6fb8); }
+.demo--minisplits .pasos li { background: #eef6fc; border: 0; }
+.demo--minisplits .formulario { border: 0; box-shadow: 0 12px 40px rgba(11, 111, 184, .15); }

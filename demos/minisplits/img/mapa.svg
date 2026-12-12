@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Mapa ilustrado">
+<rect width="600" height="340" fill="#e8f2f9"/>
+<g fill="#c6dbea" opacity=".55"><rect x="30" y="30" width="150" height="90" rx="8"/><rect x="230" y="30" width="120" height="90" rx="8"/><rect x="400" y="30" width="170" height="90" rx="8"/><rect x="30" y="170" width="150" height="140" rx="8"/><rect x="400" y="170" width="170" height="140" rx="8"/></g>
+<rect x="230" y="170" width="120" height="140" rx="8" fill="#9ccc8c" opacity=".8"/>
+<g stroke="#ffffff" stroke-width="22" fill="none"><path d="M0 145h600M205 0v340M375 0v340"/></g>
+<g stroke="#ffffff" stroke-width="2" stroke-dasharray="12 10" fill="none" opacity=".8"><path d="M0 145h600M205 0v340M375 0v340"/></g>
+<g transform="translate(300 118)"><path d="M0 0c-22-26-34-42-34-60a34 34 0 0 1 68 0c0 18-12 34-34 60z" fill="#0b6fb8" stroke="#ffffff" stroke-width="4"/><circle cy="-60" r="12" fill="#ffffff"/></g>
+<ellipse cx="300" cy="122" rx="18" ry="6" fill="#000" opacity=".2"/>
+</svg>

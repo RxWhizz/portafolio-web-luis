@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Auto y refacciones">
+<defs><linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#7d868f"/><stop offset=".5" stop-color="#e6e9ec"/><stop offset="1" stop-color="#7d868f"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e94a3f"/><stop offset="1" stop-color="#a52219"/></linearGradient></defs>
+<rect width="640" height="480" fill="#16191d"/>
+<g stroke="#262b32" stroke-width="2"><path d="M0 60h640M0 120h640M0 180h640M0 240h640M0 300h640M0 360h640M0 420h640M80 0v480M160 0v480M240 0v480M320 0v480M400 0v480M480 0v480M560 0v480"/></g>
+<rect y="350" width="640" height="10" fill="#f5a524"/>
+<path d="M70 300c0-30 20-40 50-46l70-14 60-56c20-18 40-24 70-24h110c30 0 50 10 70 30l50 50 40 8c20 4 30 20 30 40v22c0 10-6 16-16 16H86c-10 0-16-6-16-16z" fill="url(#c)"/>
+<path d="M270 196c14-12 28-16 46-16h40v70H220zM376 180h58c20 0 32 6 46 20l40 46H376z" fill="#9fc3dd" opacity=".85"/>
+<path d="M370 180v126" stroke="#a52219" stroke-width="4"/>
+<rect x="540" y="262" width="34" height="16" rx="6" fill="#ffe08a"/>
+<g transform="translate(190 330)"><circle r="54" fill="#0f1114"/><circle r="34" fill="url(#m)"/><circle r="10" fill="#16191d"/></g>
+<g transform="translate(480 330)"><circle r="54" fill="#0f1114"/><circle r="34" fill="url(#m)"/><circle r="10" fill="#16191d"/></g>
+<g transform="translate(90 80)"><circle r="46" fill="url(#m)" stroke="#4b535c" stroke-width="3"/><circle r="18" fill="#3a4148"/><circle r="6" fill="#16191d"/></g>
+<g transform="translate(560 90) rotate(30)"><rect x="-8" y="-50" width="16" height="22" rx="3" fill="#9aa3ad"/><rect x="-14" y="-30" width="28" height="50" rx="9" fill="#f4f1ea"/><path d="M-18 20h36l-4 16h-28z" fill="url(#m)"/><rect x="-10" y="36" width="20" height="30" fill="url(#m)"/></g>
+<path d="M0 450h640" stroke="#e03a2f" stroke-width="8" stroke-dasharray="60 20"/>
+</svg>
