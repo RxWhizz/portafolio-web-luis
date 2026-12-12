@@ -113,6 +113,12 @@ Cualquier hospedaje de archivos estáticos sirve. Sube **toda la carpeta** tal c
 - **Netlify o Cloudflare Pages:** arrastra la carpeta en su panel o conecta el repositorio. No hay comando de compilación; la carpeta de publicación es la raíz.
 - **Hospedaje con cPanel:** sube los archivos con el administrador de archivos o FTP a `public_html/` (o a una subcarpeta).
 
+### Buscadores
+
+- Las demos llevan `<meta name="robots" content="noindex, follow">` para que Google no muestre negocios ficticios. **Quítalo** en la página real de un cliente.
+- `sitemap.xml` lista sólo la portada. Si cambias de dirección (otro dominio), actualiza la URL ahí y el `<link rel="canonical">` de `index.html`.
+- Para pedir a Google que la revise: regístrala en Google Search Console y envía `sitemap.xml`.
+
 Antes de publicar: configura `config/contacto.js` y revisa que las demos sigan mostrando “Demo · Negocio ficticio”.
 
 ## Imágenes
